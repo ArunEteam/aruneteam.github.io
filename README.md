@@ -65,7 +65,7 @@ git commit -m "Initial portfolio commit"
 
 # 2. Create a GitHub repo named: YOUR-USERNAME.github.io
 # Then push:
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io.git
+git remote add origin https://github.com/ArunEteam/aruneteam.github.io.git
 git branch -M main
 git push -u origin main
 
