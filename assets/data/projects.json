@@ -339,7 +339,7 @@
   },
   {
     "id": "project-05",
-    "title": "Wegallop",
+    "title": "Biltmore Park",
     "shortDesc": "Pixel-perfect Figma to HTML/SCSS/JS conversion with CSS animations and  WCAG 2.0.",
     "category": [
       "html",
@@ -352,7 +352,7 @@
     ],
     "thumbnails": [
       {
-        "src": "assets/images/projects/wegallop/slide-01.jpg",
+        "src": "assets/images/projects/biltmorepark/slide-01.jpg",
         "alt": "Homepage"
       }
     ],
@@ -366,9 +366,9 @@
         "label": "WCAG"
       }
     ],
-    "liveUrl": "https://wegallop.com/",
+    "liveUrl": "https://biltmorepark.com/",
     "caseStudy": {
-      "client": "Wegallop",
+      "client": " Biltmore Park",
       "platform": "Wordpress/ HTML5 / CSS3 / JavaScript",
       "timeline": "2 Weeks",
       "role": "Front-End Developer",
@@ -388,15 +388,15 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/projects/wegallop/Home.jpg",
+          "src": "assets/images/projects/biltmorepark/Home.jpg",
           "alt": "Homepage hero"
         },
         {
-          "src": "assets/images/projects/wegallop/Details.jpg",
+          "src": "assets/images/projects/biltmorepark/Details.jpg",
           "alt": "Features section"
         },
         {
-          "src": "assets/images/projects/wegallop/Checkout.jpg",
+          "src": "assets/images/projects/biltmorepark/Checkout.jpg",
           "alt": "Home section"
         }
       ],
