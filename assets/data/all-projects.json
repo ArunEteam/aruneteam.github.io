@@ -20,7 +20,21 @@
       "GA4"
     ],
     "description": "Wholesale cap selling e-commerce website with custom Elementor widgets, advanced non-standard checkout flow, and transactional Brevo REST API email automation.",
-    "url": "https://atlantisheadwear.me/"
+    "url": "https://atlantisheadwear.me/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/Atlantis/atlantis.jpg",
+        "alt": "Atlantis Slide 01"
+      },
+      {
+        "src": "assets/images/projects/Atlantis/atlantis-02.jpg",
+        "alt": "Atlantis Slide 02"
+      },
+      {
+        "src": "assets/images/projects/Atlantis/atlantis-03.jpg",
+        "alt": "Atlantis Slide 03"
+      }
+    ]
   },
   {
     "id": 2,
@@ -43,7 +57,21 @@
       "GA4"
     ],
     "description": "Shopify eCommerce store with custom theme, third-party app integrations, product and collection setup, and email marketing workflows.",
-    "url": "https://sundooq.com"
+    "url": "https://sundooq.com",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/Sundooq/slide-01.jpg",
+        "alt": "Sundooq Slide 01"
+      },
+      {
+        "src": "assets/images/projects/Sundooq/slide-02.jpg",
+        "alt": "Sundooq Slide 02"
+      },
+      {
+        "src": "assets/images/projects/Sundooq/slide-03.jpg",
+        "alt": "Sundooq Slide 03"
+      }
+    ]
   },
   {
     "id": 3,
@@ -63,7 +91,13 @@
       "Custom CSS"
     ],
     "description": "Webflow CMS website with custom GSAP animations, dynamic mega-menu, responsive CMS collections, and on-page SEO.",
-    "url": "https://rightshift.co"
+    "url": "https://rightshift.co",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/RightShift/slide-01.jpg",
+        "alt": "Homepage"
+      }
+    ]
   },
   {
     "id": 4,
@@ -85,7 +119,13 @@
       "HTML5"
     ],
     "description": "WordPress single page website featuring full custom theme with Gutenberg blocks, Calendly appointment booking API, and Tailwind CSS.",
-    "url": "https://thebigyes.co/"
+    "url": "https://thebigyes.co/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/thebigyes/slide-01.jpg",
+        "alt": "Homepage"
+      }
+    ]
   },
   {
     "id": 5,
@@ -106,7 +146,13 @@
       "WCAG 2.0"
     ],
     "description": "Pixel-perfect Figma to HTML/SCSS/JS conversion with custom CSS animations, WCAG 2.0 accessibility compliance, and performance tuning.",
-    "url": "https://wegallop.com/"
+    "url": "https://wegallop.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/wegallop/slide-01.jpg",
+        "alt": "Homepage"
+      }
+    ]
   },
   {
     "id": 6,
@@ -127,10 +173,16 @@
       "JavaScript"
     ],
     "description": "Multi-network enterprise WordPress website with custom theme setup, location-based Google Maps API integration, and custom email workflows.",
-    "url": "https://memorialplanning.com"
+    "url": "https://memorialplanning.com",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/memorialplanning/slide-01.jpg",
+        "alt": "Homepage"
+      }
+    ]
   },
   {
-    "id": 1,
+    "id": 7,
     "name": "The Ramble Biltmore Forest",
     "domain": "Community Development",
     "platform": "WordPress",
@@ -149,10 +201,16 @@
       "cURL"
     ],
     "description": "Custom developed theme and Salesforce lead API integration after form submission.",
-    "url": "https://rambledev.wpengine.com/"
+    "url": "https://ramblebiDltmoreforest.com",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/ramblebiltmoreforest/slide-01.jpg",
+        "alt": "The Ramble Biltmore Forest website preview"
+      }
+    ]
   },
   {
-    "id": 2,
+    "id": 8,
     "name": "O2B Kids",
     "domain": "Education",
     "platform": "WordPress",
@@ -171,10 +229,16 @@
       "Ajax"
     ],
     "description": "Custom developed theme, intellikidsystems API integration, Google Maps API for nearest school location, and custom plugin for class schedules.",
-    "url": "https://o2bkids.com/"
+    "url": "https://o2bkids.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/o2b-kids/slide-01.jpg",
+        "alt": "O2B Kids website preview"
+      }
+    ]
   },
   {
-    "id": 3,
+    "id": 9,
     "name": "Veterans Alliance",
     "domain": "Aircraft & Aerospace",
     "platform": "WordPress",
@@ -191,10 +255,16 @@
       "WP Engine"
     ],
     "description": "Custom developed corporate theme integrated with high-performance WP Engine server environment.",
-    "url": "https://www.veterans-alliance.com/"
+    "url": "https://www.veterans-alliance.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/veterans-alliance/slide-01.jpg",
+        "alt": "Veterans Alliance website preview"
+      }
+    ]
   },
   {
-    "id": 4,
+    "id": 10,
     "name": "Thumbprint",
     "domain": "Printing & Brand Logistics",
     "platform": "WordPress",
@@ -211,10 +281,16 @@
       "360 3D"
     ],
     "description": "Custom developed theme with interactive animations and embedded 360-degree 3D product integration.",
-    "url": "https://thumbprint.com/"
+    "url": "https://thumbprint.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/thumbprint/slide-01.jpg",
+        "alt": "Thumbprint website preview"
+      }
+    ]
   },
   {
-    "id": 5,
+    "id": 11,
     "name": "Copies America",
     "domain": "Printing & E-Commerce",
     "platform": "Laravel",
@@ -235,10 +311,16 @@
       "PayPal"
     ],
     "description": "USPS shipping API integration, PayPal and credit card gateway. Custom developed CMS tailored for printing items.",
-    "url": "https://copiesamerica.com/"
+    "url": "https://copiesamerica.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/copies-america/slide-01.jpg",
+        "alt": "Copies America website preview"
+      }
+    ]
   },
   {
-    "id": 6,
+    "id": 12,
     "name": "Interaction Project",
     "domain": "Geographical Research",
     "platform": "WordPress",
@@ -254,10 +336,16 @@
       "jQuery"
     ],
     "description": "Custom developed responsive theme for international geographical and cultural research.",
-    "url": "https://interactionproject.org/"
+    "url": "https://interactionproject.org/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Interaction Project website preview"
+      }
+    ]
   },
   {
-    "id": 7,
+    "id": 13,
     "name": "Florida Friends",
     "domain": "Travel & Apparel",
     "platform": "Shopify",
@@ -275,10 +363,16 @@
       "Shopify"
     ],
     "description": "Customized Shopify Liquid theme with branded interactive animations and optimized checkout.",
-    "url": "https://vibe.thumbprint.com/"
+    "url": "https://vibe.thumbprint.com/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Florida Friends website preview"
+      }
+    ]
   },
   {
-    "id": 8,
+    "id": 14,
     "name": "Pedal Pushers LLC",
     "domain": "Informative & Apparel",
     "platform": "WordPress",
@@ -295,10 +389,16 @@
       "Brand Identity"
     ],
     "description": "Custom developed responsive WordPress theme with proprietary logo and brand assets.",
-    "url": "https://pedalpushers.co/"
+    "url": "https://pedalpushers.co/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/pedal-pushers-llc/slide-01.jpg",
+        "alt": "Pedal Pushers LLC website preview"
+      }
+    ]
   },
   {
-    "id": 9,
+    "id": 15,
     "name": "Marthakal",
     "domain": "E-Commerce & Events",
     "platform": "Duda",
@@ -315,10 +415,16 @@
       "Duda"
     ],
     "description": "Customized Duda theme supporting events scheduling and e-commerce for indigenous organization.",
-    "url": "https://www.marthakal.org/"
+    "url": "https://www.marthakal.org/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/marthakal/slide-01.jpg",
+        "alt": "Marthakal website preview"
+      }
+    ]
   },
   {
-    "id": 10,
+    "id": 16,
     "name": "Venly",
     "domain": "Fintech & Technology",
     "platform": "Duda",
@@ -334,10 +440,16 @@
       "Duda"
     ],
     "description": "Customized modern theme with clean interactive UI layouts and corporate brand integration.",
-    "url": "https://venlyapp.com/"
+    "url": "https://venlyapp.com/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Venly website preview"
+      }
+    ]
   },
   {
-    "id": 11,
+    "id": 17,
     "name": "Central Coast Smoke Alarms",
     "domain": "Safety & Compliance",
     "platform": "WordPress",
@@ -354,10 +466,16 @@
       "Elementor"
     ],
     "description": "Customized WordPress theme integrated with Elementor for fast property compliance bookings.",
-    "url": "https://centralcoastsmokealarms.com.au/"
+    "url": "https://centralcoastsmokealarms.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/central-coast-smoke-alarms/slide-01.jpg",
+        "alt": "Central Coast Smoke Alarms website preview"
+      }
+    ]
   },
   {
-    "id": 12,
+    "id": 18,
     "name": "Be-Sure",
     "domain": "Safety & Inspection",
     "platform": "WordPress",
@@ -373,10 +491,16 @@
       "jQuery"
     ],
     "description": "Custom developed mobile-first theme for certified residential safety inspections.",
-    "url": "https://be-sure.au/"
+    "url": "https://be-sure.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/be-sure/slide-01.jpg",
+        "alt": "Be-Sure website preview"
+      }
+    ]
   },
   {
-    "id": 13,
+    "id": 19,
     "name": "Kooindah Waters Community Association",
     "domain": "Community Development",
     "platform": "Duda",
@@ -392,10 +516,16 @@
       "Duda"
     ],
     "description": "Customized Duda residential portal with member notices and facility guides.",
-    "url": "https://www.kooindahwaters.com.au/"
+    "url": "https://www.kooindahwaters.com.au/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Kooindah Waters Community Association website preview"
+      }
+    ]
   },
   {
-    "id": 14,
+    "id": 20,
     "name": "The Barcoo Independent",
     "domain": "News & Publishing",
     "platform": "WordPress",
@@ -414,10 +544,16 @@
       "eWay Gateway"
     ],
     "description": "Custom developed theme and paid subscription membership functionality with eWay payment gateway.",
-    "url": "https://www.thebarcooindependent.com.au/"
+    "url": "https://www.thebarcooindependent.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/the-barcoo-independent/slide-01.jpg",
+        "alt": "The Barcoo Independent website preview"
+      }
+    ]
   },
   {
-    "id": 15,
+    "id": 21,
     "name": "Ace Fabricator",
     "domain": "Industrial & Manufacturing",
     "platform": "WordPress",
@@ -433,10 +569,16 @@
       "jQuery"
     ],
     "description": "Customized industrial engineering theme showcasing structural steel fabrication capabilities.",
-    "url": "https://acefabricator.com/"
+    "url": "https://acefabricator.com/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Ace Fabricator website preview"
+      }
+    ]
   },
   {
-    "id": 16,
+    "id": 22,
     "name": "Buy Safe Build Smart",
     "domain": "Safety & E-Commerce",
     "platform": "WordPress",
@@ -455,10 +597,16 @@
       "Stripe API"
     ],
     "description": "Custom developed theme and e-commerce integrated with Stripe payment gateway.",
-    "url": "https://buysafebuildsmart.com/"
+    "url": "https://buysafebuildsmart.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/buy-safe-build-smart/slide-01.jpg",
+        "alt": "Buy Safe Build Smart website preview"
+      }
+    ]
   },
   {
-    "id": 17,
+    "id": 23,
     "name": "Yarrawarra Aboriginal Cultural Centre",
     "domain": "Entertainment & Culture",
     "platform": "WordPress",
@@ -477,10 +625,16 @@
       "Elementor"
     ],
     "description": "Customized theme with Elementor and automated PayPal donation processing.",
-    "url": "https://yarrawarra.com.au/"
+    "url": "https://yarrawarra.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/yarrawarra-aboriginal-cultural-centre/slide-01.jpg",
+        "alt": "Yarrawarra Aboriginal Cultural Centre website preview"
+      }
+    ]
   },
   {
-    "id": 18,
+    "id": 24,
     "name": "Triveni Packaging",
     "domain": "Industrial Machinery",
     "platform": "WordPress",
@@ -496,10 +650,16 @@
       "jQuery"
     ],
     "description": "Custom developed corporate theme with specialized packaging machinery post listings.",
-    "url": "https://www.trivenipackaging.com/"
+    "url": "https://www.trivenipackaging.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/triveni-packaging/slide-01.jpg",
+        "alt": "Triveni Packaging website preview"
+      }
+    ]
   },
   {
-    "id": 19,
+    "id": 25,
     "name": "Alhasnaa Signature",
     "domain": "Fashion & E-Commerce",
     "platform": "WordPress",
@@ -518,10 +678,16 @@
       "MyFatoorah Gateway"
     ],
     "description": "Custom developed luxury e-commerce theme with MyFatoorah gateway, multilingual, multi-currency, and bespoke measurement selector.",
-    "url": "https://alhasnaasignature.com/"
+    "url": "https://alhasnaasignature.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/alhasnaasignature/slide-01.jpg",
+        "alt": "Alhasnaa Signature website preview"
+      }
+    ]
   },
   {
-    "id": 20,
+    "id": 26,
     "name": "Experienced Office Furniture",
     "domain": "Furniture & E-Commerce",
     "platform": "WordPress",
@@ -541,10 +707,16 @@
       "Cloudflare"
     ],
     "description": "Custom developed theme and e-commerce with eWay gateway. Integrated with Cloudways and Cloudflare.",
-    "url": "https://experiencedofficefurniture.com.au/"
+    "url": "https://experiencedofficefurniture.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/experienced-office-furniture/slide-01.jpg",
+        "alt": "Experienced Office Furniture website preview"
+      }
+    ]
   },
   {
-    "id": 21,
+    "id": 27,
     "name": "HSE Toolbox",
     "domain": "Safety Community & Forum",
     "platform": "WordPress",
@@ -562,10 +734,16 @@
       "Cloudways"
     ],
     "description": "Custom developed health and safety theme with integrated community forum on Cloudways infrastructure.",
-    "url": "https://hsetoolbox.com/"
+    "url": "https://hsetoolbox.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/hse-toolbox/slide-01.jpg",
+        "alt": "HSE Toolbox website preview"
+      }
+    ]
   },
   {
-    "id": 22,
+    "id": 28,
     "name": "Accreditas",
     "domain": "Corporate Consulting",
     "platform": "WordPress",
@@ -581,10 +759,16 @@
       "jQuery"
     ],
     "description": "Customized corporate theme built for international compliance and certification auditing.",
-    "url": "https://accreditas.com/"
+    "url": "https://accreditas.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/accreditas/slide-01.jpg",
+        "alt": "Accreditas website preview"
+      }
+    ]
   },
   {
-    "id": 23,
+    "id": 29,
     "name": "Inspiresteel",
     "domain": "Industrial Fabrication",
     "platform": "WordPress",
@@ -600,10 +784,16 @@
       "jQuery"
     ],
     "description": "Customized responsive showcase for precision architectural steel and metal fabrication.",
-    "url": "https://inspiresteel.co/"
+    "url": "https://inspiresteel.co/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/inspiresteel/slide-01.jpg",
+        "alt": "Inspiresteel website preview"
+      }
+    ]
   },
   {
-    "id": 24,
+    "id": 30,
     "name": "O2B Early Education",
     "domain": "Education & Childcare",
     "platform": "WordPress",
@@ -619,10 +809,16 @@
       "jQuery"
     ],
     "description": "Custom developed theme optimized for prospective parent inquiries and child enrollment workflows.",
-    "url": "https://o2bearlyeducation.com/"
+    "url": "https://o2bearlyeducation.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/o2b-early-education/slide-01.jpg",
+        "alt": "O2B Early Education website preview"
+      }
+    ]
   },
   {
-    "id": 25,
+    "id": 31,
     "name": "Xureal",
     "domain": "Entertainment & Digital",
     "platform": "WordPress",
@@ -639,10 +835,16 @@
       "CSS Animations"
     ],
     "description": "Custom developed theme featuring interactive scroll animations and digital agency showcase.",
-    "url": "https://xureal.com/"
+    "url": "https://xureal.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/xureal/slide-01.jpg",
+        "alt": "Xureal website preview"
+      }
+    ]
   },
   {
-    "id": 26,
+    "id": 32,
     "name": "SFAI Qatar",
     "domain": "Audit & Financial Services",
     "platform": "WordPress",
@@ -658,10 +860,16 @@
       "jQuery"
     ],
     "description": "Custom developed corporate theme for global accounting, tax advisory, and business audit network.",
-    "url": "https://sfaiqatar.com/"
+    "url": "https://sfaiqatar.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/sfai-qatar/slide-01.jpg",
+        "alt": "SFAI Qatar website preview"
+      }
+    ]
   },
   {
-    "id": 27,
+    "id": 33,
     "name": "Biz Clips",
     "domain": "Digital Branding & Media",
     "platform": "Web Design",
@@ -676,10 +884,16 @@
       "CSS3"
     ],
     "description": "Custom developed logo, branding guidelines, and digital asset library.",
-    "url": "https://bizclips.app/"
+    "url": "https://bizclips.app/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/biz-clips/slide-01.jpg",
+        "alt": "Biz Clips website preview"
+      }
+    ]
   },
   {
-    "id": 28,
+    "id": 34,
     "name": "The Able Channel",
     "domain": "Healthcare Streaming",
     "platform": "WordPress",
@@ -696,10 +910,16 @@
       "Video Streaming"
     ],
     "description": "Custom developed theme and interactive video sliders for patient-focused healthcare streaming network.",
-    "url": "https://theablechannel.com/"
+    "url": "https://theablechannel.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/the-able-channel/slide-01.jpg",
+        "alt": "The Able Channel website preview"
+      }
+    ]
   },
   {
-    "id": 29,
+    "id": 35,
     "name": "Legal OS",
     "domain": "Legal Technology",
     "platform": "Responsive Web",
@@ -715,10 +935,16 @@
       "GSAP Animations"
     ],
     "description": "Custom developed theme with high-performance interactive GSAP motion and modern UI components.",
-    "url": "https://legalos.com/"
+    "url": "https://legalos.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/legal-os/slide-01.jpg",
+        "alt": "Legal OS website preview"
+      }
+    ]
   },
   {
-    "id": 30,
+    "id": 36,
     "name": "Form and Thread",
     "domain": "Apparel & E-Commerce",
     "platform": "Shopify",
@@ -736,10 +962,16 @@
       "Shopify"
     ],
     "description": "Customized Shopify store tailored for London-based sustainable luxury menswear brand.",
-    "url": "https://formandthread.com/"
+    "url": "https://formandthread.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/form-and-thread/slide-01.jpg",
+        "alt": "Form and Thread website preview"
+      }
+    ]
   },
   {
-    "id": 31,
+    "id": 37,
     "name": "PMZ Marketing",
     "domain": "Business Strategy",
     "platform": "PlatformOS",
@@ -757,10 +989,16 @@
       "PlatformOS"
     ],
     "description": "Custom developed responsive theme built on PlatformOS enterprise application platform.",
-    "url": "https://www.pmzmarketing.com.au/"
+    "url": "https://www.pmzmarketing.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/pmz-marketing/slide-01.jpg",
+        "alt": "PMZ Marketing website preview"
+      }
+    ]
   },
   {
-    "id": 32,
+    "id": 38,
     "name": "Creason Enterprises",
     "domain": "Civil Engineering & Construction",
     "platform": "WordPress",
@@ -776,10 +1014,16 @@
       "jQuery"
     ],
     "description": "Custom developed responsive corporate portal for commercial grading and underground construction.",
-    "url": "https://www.creasonenterprises.com/"
+    "url": "https://www.creasonenterprises.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/creason-enterprises/slide-01.jpg",
+        "alt": "Creason Enterprises website preview"
+      }
+    ]
   },
   {
-    "id": 33,
+    "id": 39,
     "name": "Roots of Connection",
     "domain": "Travel & Experiential Events",
     "platform": "WordPress",
@@ -796,10 +1040,16 @@
       "Event Calendar"
     ],
     "description": "Custom developed theme with calendar-based event bookings and custom filterable image gallery.",
-    "url": "https://create-roc.com/"
+    "url": "https://create-roc.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/roots-of-connection/slide-01.jpg",
+        "alt": "Roots of Connection website preview"
+      }
+    ]
   },
   {
-    "id": 34,
+    "id": 40,
     "name": "Merton Living",
     "domain": "Senior Living & Community",
     "platform": "Duda",
@@ -815,10 +1065,16 @@
       "Duda"
     ],
     "description": "Customized Duda theme providing accessibility-friendly layouts for aged care and retirement living.",
-    "url": "https://www.mertonliving.org.au/"
+    "url": "https://www.mertonliving.org.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/merton-living/slide-01.jpg",
+        "alt": "Merton Living website preview"
+      }
+    ]
   },
   {
-    "id": 35,
+    "id": 41,
     "name": "Nargis Dutt Memorial Foundation",
     "domain": "Healthcare Non-Profit",
     "platform": "WordPress",
@@ -835,10 +1091,16 @@
       "Donation Integration"
     ],
     "description": "Customized theme built for international medical charity foundation providing cancer treatment funding.",
-    "url": "https://ndmfny.org/"
+    "url": "https://ndmfny.org/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Nargis Dutt Memorial Foundation website preview"
+      }
+    ]
   },
   {
-    "id": 36,
+    "id": 42,
     "name": "Free Me Company",
     "domain": "Healthcare & Wellness",
     "platform": "WordPress",
@@ -856,10 +1118,16 @@
       "Mailchimp API"
     ],
     "description": "Customized theme integrated with Mailchimp automation for wellness therapy clinic.",
-    "url": "https://freemecompany.com/"
+    "url": "https://freemecompany.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/free-me-company/slide-01.jpg",
+        "alt": "Free Me Company website preview"
+      }
+    ]
   },
   {
-    "id": 37,
+    "id": 43,
     "name": "Eventeam",
     "domain": "Entertainment & Production",
     "platform": "WordPress",
@@ -875,10 +1143,16 @@
       "jQuery"
     ],
     "description": "Custom developed responsive theme for large-scale corporate event planning and production.",
-    "url": "https://eventeam.qa/"
+    "url": "https://eventeam.qa/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/eventeam/slide-01.jpg",
+        "alt": "Eventeam website preview"
+      }
+    ]
   },
   {
-    "id": 38,
+    "id": 44,
     "name": "Figtree Motel",
     "domain": "Hospitality & Accommodation",
     "platform": "Duda",
@@ -894,10 +1168,16 @@
       "Duda"
     ],
     "description": "Custom developed responsive hotel site with room category listings and direct booking buttons.",
-    "url": "https://www.figtreemotel.com.au/"
+    "url": "https://www.figtreemotel.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/figtree-motel/slide-01.jpg",
+        "alt": "Figtree Motel website preview"
+      }
+    ]
   },
   {
-    "id": 39,
+    "id": 45,
     "name": "My Journey to Green",
     "domain": "Blog & Environmental Living",
     "platform": "WordPress",
@@ -913,10 +1193,16 @@
       "jQuery"
     ],
     "description": "Customized clean typography theme focused on eco-friendly lifestyle reading experience.",
-    "url": "https://myjourneytogreen.com/"
+    "url": "https://myjourneytogreen.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/my-journey-to-green/slide-01.jpg",
+        "alt": "My Journey to Green website preview"
+      }
+    ]
   },
   {
-    "id": 40,
+    "id": 46,
     "name": "Wamberal Physiotherapy",
     "domain": "Healthcare & Physiotherapy",
     "platform": "Duda",
@@ -932,10 +1218,16 @@
       "Duda"
     ],
     "description": "Custom developed clinical healthcare website featuring allied health team profiles and appointment inquiries.",
-    "url": "https://www.wamberalphysiotherapy.com.au/"
+    "url": "https://www.wamberalphysiotherapy.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/wamberal-physiotherapy/slide-01.jpg",
+        "alt": "Wamberal Physiotherapy website preview"
+      }
+    ]
   },
   {
-    "id": 41,
+    "id": 47,
     "name": "Namaha",
     "domain": "Charity & Philanthropy",
     "platform": "WordPress",
@@ -951,10 +1243,16 @@
       "jQuery"
     ],
     "description": "Customized responsive theme for non-profit humanitarian aid foundation.",
-    "url": "https://namaha.org/"
+    "url": "https://namaha.org/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/namaha/slide-01.jpg",
+        "alt": "Namaha website preview"
+      }
+    ]
   },
   {
-    "id": 42,
+    "id": 48,
     "name": "Cheapest Work Boots",
     "domain": "Apparel & E-Commerce",
     "platform": "Duda",
@@ -971,10 +1269,16 @@
       "Duda"
     ],
     "description": "Customized high-volume e-commerce catalog for industrial and trade safety footwear.",
-    "url": "https://www.cheapestworkboots.com.au/"
+    "url": "https://www.cheapestworkboots.com.au/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Cheapest Work Boots website preview"
+      }
+    ]
   },
   {
-    "id": 43,
+    "id": 49,
     "name": "2A Legal",
     "domain": "Legal & E-Commerce",
     "platform": "WordPress",
@@ -993,10 +1297,16 @@
       "Stripe API"
     ],
     "description": "Custom developed theme with customized paid membership system and Stripe recurring payment gateway.",
-    "url": "https://2a-legal.com/"
+    "url": "https://2a-legal.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/2a-legal/slide-01.jpg",
+        "alt": "2A Legal website preview"
+      }
+    ]
   },
   {
-    "id": 44,
+    "id": 50,
     "name": "All Threads",
     "domain": "Craft & E-Commerce",
     "platform": "Shopify",
@@ -1014,10 +1324,16 @@
       "Shopify"
     ],
     "description": "Customized Shopify store for specialty needlecraft, embroidery threads, and textile supplies.",
-    "url": "https://www.allthreads.com.au/"
+    "url": "https://www.allthreads.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/all-threads/slide-01.jpg",
+        "alt": "All Threads website preview"
+      }
+    ]
   },
   {
-    "id": 45,
+    "id": 51,
     "name": "David Green",
     "domain": "Fine Art Printing & E-Commerce",
     "platform": "Duda",
@@ -1034,10 +1350,16 @@
       "Duda"
     ],
     "description": "Customized e-commerce storefront for fine art photographic prints and framing services.",
-    "url": "https://www.davidgreen.com.au/"
+    "url": "https://www.davidgreen.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/david-green/slide-01.jpg",
+        "alt": "David Green website preview"
+      }
+    ]
   },
   {
-    "id": 46,
+    "id": 52,
     "name": "Sidebar",
     "domain": "Logistics & Delivery Tech",
     "platform": "WordPress",
@@ -1054,10 +1376,16 @@
       "GSAP Animations"
     ],
     "description": "Custom developed theme and interactive GSAP animations built for last-mile logistics dispatch.",
-    "url": "https://gosidebar.com/"
+    "url": "https://gosidebar.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/sidebar/slide-01.jpg",
+        "alt": "Sidebar website preview"
+      }
+    ]
   },
   {
-    "id": 47,
+    "id": 53,
     "name": "Derive Systems",
     "domain": "Automotive & Fleet Software",
     "platform": "WordPress",
@@ -1073,10 +1401,16 @@
       "jQuery"
     ],
     "description": "Custom developed enterprise corporate theme for vehicle fleet telemetry and performance calibration.",
-    "url": "https://www.derivesystems.com/"
+    "url": "https://www.derivesystems.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/derive-systems/slide-01.jpg",
+        "alt": "Derive Systems website preview"
+      }
+    ]
   },
   {
-    "id": 48,
+    "id": 54,
     "name": "Enlightened Design Studio",
     "domain": "Architectural Design Studio",
     "platform": "Duda",
@@ -1092,10 +1426,16 @@
       "Duda"
     ],
     "description": "Customized visual portfolio theme for architectural lighting designers and spatial consultants.",
-    "url": "https://www.enlighteneddesignstudio.com.au/"
+    "url": "https://www.enlighteneddesignstudio.com.au/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Enlightened Design Studio website preview"
+      }
+    ]
   },
   {
-    "id": 49,
+    "id": 55,
     "name": "Entertainment Ideas",
     "domain": "Live Entertainment Agency",
     "platform": "WordPress",
@@ -1111,10 +1451,16 @@
       "jQuery"
     ],
     "description": "Custom developed theme for corporate entertainment booking agency with categorized performer rosters.",
-    "url": "https://entertainmentideas.com/"
+    "url": "https://entertainmentideas.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/entertainment-ideas/slide-01.jpg",
+        "alt": "Entertainment Ideas website preview"
+      }
+    ]
   },
   {
-    "id": 50,
+    "id": 56,
     "name": "North West 200",
     "domain": "Motorsport & Major Events",
     "platform": "WordPress",
@@ -1130,10 +1476,16 @@
       "jQuery"
     ],
     "description": "Custom developed high-traffic event portal for Ireland's premier international road racing competition.",
-    "url": "https://www.northwest200.org/"
+    "url": "https://www.northwest200.org/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/north-west-200/slide-01.jpg",
+        "alt": "North West 200 website preview"
+      }
+    ]
   },
   {
-    "id": 51,
+    "id": 57,
     "name": "Eugenius",
     "domain": "Business Intelligence & Tech",
     "platform": "WordPress",
@@ -1150,10 +1502,16 @@
       "CSS Animations"
     ],
     "description": "Custom developed theme and interactive animations for enterprise software and business analytics.",
-    "url": "https://www.eugenius.com/"
+    "url": "https://www.eugenius.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/eugenius/slide-01.jpg",
+        "alt": "Eugenius website preview"
+      }
+    ]
   },
   {
-    "id": 52,
+    "id": 58,
     "name": "Gender Matters",
     "domain": "Education & Advocacy",
     "platform": "Duda",
@@ -1169,10 +1527,16 @@
       "Duda"
     ],
     "description": "Customized resource and research publication portal built on Duda.",
-    "url": "https://www.gendermatters.com.au/"
+    "url": "https://www.gendermatters.com.au/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Gender Matters website preview"
+      }
+    ]
   },
   {
-    "id": 53,
+    "id": 59,
     "name": "ISCCO",
     "domain": "Industrial Engineering",
     "platform": "WordPress",
@@ -1188,10 +1552,16 @@
       "jQuery"
     ],
     "description": "Custom developed corporate portal for oilfield, industrial piping, and mechanical equipment supply.",
-    "url": "https://iscco.ae/"
+    "url": "https://iscco.ae/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/iscco/slide-01.jpg",
+        "alt": "ISCCO website preview"
+      }
+    ]
   },
   {
-    "id": 54,
+    "id": 60,
     "name": "Karma Sweden",
     "domain": "Travel & Wellness Retreats",
     "platform": "WordPress",
@@ -1207,10 +1577,16 @@
       "jQuery"
     ],
     "description": "Custom developed travel showcase and wellness booking portal.",
-    "url": "https://karmasweden.com/"
+    "url": "https://karmasweden.com/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Karma Sweden website preview"
+      }
+    ]
   },
   {
-    "id": 55,
+    "id": 61,
     "name": "LabXP",
     "domain": "Printing & Diagnostic Tech",
     "platform": "WordPress",
@@ -1226,10 +1602,16 @@
       "jQuery"
     ],
     "description": "Custom developed theme for digital photo lab software and commercial printing workflows.",
-    "url": "https://labxp.com/"
+    "url": "https://labxp.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/labxp/slide-01.jpg",
+        "alt": "LabXP website preview"
+      }
+    ]
   },
   {
-    "id": 56,
+    "id": 62,
     "name": "Lacroix Davis",
     "domain": "Forensic Engineering",
     "platform": "WordPress",
@@ -1245,10 +1627,16 @@
       "jQuery"
     ],
     "description": "Custom developed corporate theme for structural forensic engineering and expert witness services.",
-    "url": "https://www.lacroixdavis.com/"
+    "url": "https://www.lacroixdavis.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/lacroix-davis/slide-01.jpg",
+        "alt": "Lacroix Davis website preview"
+      }
+    ]
   },
   {
-    "id": 57,
+    "id": 63,
     "name": "LTC Healthcare",
     "domain": "Medical & Healthcare",
     "platform": "WordPress",
@@ -1264,10 +1652,16 @@
       "jQuery"
     ],
     "description": "Custom developed corporate B2B theme for ISO-certified medical device supply and distribution.",
-    "url": "https://ltchealthcare.co.uk/"
+    "url": "https://ltchealthcare.co.uk/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/ltc-healthcare/slide-01.jpg",
+        "alt": "LTC Healthcare website preview"
+      }
+    ]
   },
   {
-    "id": 58,
+    "id": 64,
     "name": "The Melbourne Spinal & Sports Medicine",
     "domain": "Healthcare & Sports Medicine",
     "platform": "WordPress",
@@ -1283,10 +1677,16 @@
       "jQuery"
     ],
     "description": "Customized clinical theme for multidisciplinary sports medicine, osteopathy, and physiotherapy care.",
-    "url": "https://melbournespinalsportsmedicine.com.au/"
+    "url": "https://melbournespinalsportsmedicine.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/the-melbourne-spinal-sports-medicine/slide-01.jpg",
+        "alt": "The Melbourne Spinal & Sports Medicine website preview"
+      }
+    ]
   },
   {
-    "id": 59,
+    "id": 65,
     "name": "Outland Denim",
     "domain": "Fashion & Sustainable E-Commerce",
     "platform": "Shopify",
@@ -1304,10 +1704,16 @@
       "Shopify"
     ],
     "description": "Customized high-volume Shopify theme for internationally recognized B-Corp certified ethical denim brand.",
-    "url": "https://www.outlanddenim.com.au/"
+    "url": "https://www.outlanddenim.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/outland-denim/slide-01.jpg",
+        "alt": "Outland Denim website preview"
+      }
+    ]
   },
   {
-    "id": 60,
+    "id": 66,
     "name": "Pradere Office",
     "domain": "Commercial Furniture & Interior",
     "platform": "WordPress",
@@ -1323,10 +1729,16 @@
       "jQuery"
     ],
     "description": "Custom developed theme featuring architectural office furniture catalogs and space planning solutions.",
-    "url": "https://pradereoffice.com/"
+    "url": "https://pradereoffice.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/pradere-office/slide-01.jpg",
+        "alt": "Pradere Office website preview"
+      }
+    ]
   },
   {
-    "id": 61,
+    "id": 67,
     "name": "QI Card",
     "domain": "Smart Business Card & E-Commerce",
     "platform": "WordPress",
@@ -1344,10 +1756,16 @@
       "Custom Product Customizer"
     ],
     "description": "Custom developed theme, custom product builder for contactless cards, and proprietary brand logo.",
-    "url": "https://www.theqicard.com/"
+    "url": "https://www.theqicard.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/qi-card/slide-01.jpg",
+        "alt": "QI Card website preview"
+      }
+    ]
   },
   {
-    "id": 62,
+    "id": 68,
     "name": "Quill Safety",
     "domain": "Industrial PPE & E-Commerce",
     "platform": "Shopify",
@@ -1365,10 +1783,16 @@
       "Shopify"
     ],
     "description": "Customized Shopify store tailored for compliant industrial safety apparel, footwear, and PPE.",
-    "url": "https://www.quillsafety.com.au/"
+    "url": "https://www.quillsafety.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/quill-safety/slide-01.jpg",
+        "alt": "Quill Safety website preview"
+      }
+    ]
   },
   {
-    "id": 63,
+    "id": 69,
     "name": "Sacramento Patio",
     "domain": "Outdoor Living & Construction",
     "platform": "WordPress",
@@ -1385,10 +1809,16 @@
       "WP Engine"
     ],
     "description": "Custom developed theme integrated with WP Engine server for custom patio enclosures and sunrooms.",
-    "url": "https://www.sacramentopatio.com/"
+    "url": "https://www.sacramentopatio.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/sacramento-patio/slide-01.jpg",
+        "alt": "Sacramento Patio website preview"
+      }
+    ]
   },
   {
-    "id": 64,
+    "id": 70,
     "name": "Cheap Fire Extinguishers",
     "domain": "Safety & E-Commerce",
     "platform": "WordPress",
@@ -1407,10 +1837,16 @@
       "PayPal API"
     ],
     "description": "Customized e-commerce theme with PayPal payment gateway for certified fire safety equipment.",
-    "url": "https://cheapfireextinguishers.com.au/"
+    "url": "https://cheapfireextinguishers.com.au/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/cheap-fire-extinguishers/slide-01.jpg",
+        "alt": "Cheap Fire Extinguishers website preview"
+      }
+    ]
   },
   {
-    "id": 65,
+    "id": 71,
     "name": "South Bay Circuits",
     "domain": "Electronics & PCB Manufacturing",
     "platform": "WordPress",
@@ -1427,10 +1863,16 @@
       "WP Engine"
     ],
     "description": "Customized industrial theme on WP Engine for printed circuit board fabrication and assembly.",
-    "url": "https://sbcinc.com/"
+    "url": "https://sbcinc.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/south-bay-circuits/slide-01.jpg",
+        "alt": "South Bay Circuits website preview"
+      }
+    ]
   },
   {
-    "id": 66,
+    "id": 72,
     "name": "Shades House",
     "domain": "Smart Home Automation",
     "platform": "Responsive Web",
@@ -1446,10 +1888,16 @@
       "Foundation Framework"
     ],
     "description": "Custom developed responsive theme for motorized blinds, architectural shades, and smart home automation.",
-    "url": "https://shadeshouse.com/"
+    "url": "https://shadeshouse.com/",
+    "thumbnails": [
+      {
+        "src": "",
+        "alt": "Shades House website preview"
+      }
+    ]
   },
   {
-    "id": 67,
+    "id": 73,
     "name": "Soroptimist Sacramento",
     "domain": "Non-Profit & Philanthropy",
     "platform": "WordPress",
@@ -1468,10 +1916,16 @@
       "WP Engine"
     ],
     "description": "Customized theme with paid member registration and recurring membership functionality on WP Engine.",
-    "url": "https://soroptimistsacramento.com/"
+    "url": "https://soroptimistsacramento.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/soroptimist-sacramento/slide-01.jpg",
+        "alt": "Soroptimist Sacramento website preview"
+      }
+    ]
   },
   {
-    "id": 68,
+    "id": 74,
     "name": "Terrasmart",
     "domain": "Solar & Clean Energy",
     "platform": "WordPress",
@@ -1487,10 +1941,16 @@
       "jQuery"
     ],
     "description": "Customized corporate theme showcasing utility-scale solar racking and foundation engineering.",
-    "url": "https://www.terrasmart.com/"
+    "url": "https://www.terrasmart.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/terrasmart/slide-01.jpg",
+        "alt": "Terrasmart website preview"
+      }
+    ]
   },
   {
-    "id": 69,
+    "id": 75,
     "name": "Nooba",
     "domain": "Fashion & Model Management",
     "platform": "WordPress",
@@ -1506,10 +1966,16 @@
       "jQuery"
     ],
     "description": "Custom developed talent portfolio theme for international fashion and commercial model casting.",
-    "url": "https://nooba.es/"
+    "url": "https://nooba.es/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/nooba/slide-01.jpg",
+        "alt": "Nooba website preview"
+      }
+    ]
   },
   {
-    "id": 70,
+    "id": 76,
     "name": "Hagamos el Indio",
     "domain": "Children's Art & Decor",
     "platform": "WordPress",
@@ -1525,6 +1991,12 @@
       "jQuery"
     ],
     "description": "Custom developed portfolio theme for artistic illustration, custom children's bedding, and decor.",
-    "url": "https://hagamoselindio.com/"
+    "url": "https://hagamoselindio.com/",
+    "thumbnails": [
+      {
+        "src": "assets/images/projects/hagamos-el-indio/slide-01.jpg",
+        "alt": "Hagamos el Indio website preview"
+      }
+    ]
   }
 ]
